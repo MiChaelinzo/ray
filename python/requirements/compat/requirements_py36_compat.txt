@@ -8,15 +8,15 @@
 # for good.
 
 # ML libraries
-torch==2.8.0
+torch==2.13.0
 tensorflow==2.6.0
-keras==3.13.2
+keras==3.15.0
 
 # Torch addons
 torchmetrics==0.7.3
 torchvision==0.8.1
 
-pytorch-lightning==2.6.1
+pytorch-lightning==2.6.6
 
 # Upstream libraries
 lightgbm_ray==0.1.5
